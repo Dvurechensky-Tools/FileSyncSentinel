@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 13 декабря 2026 06:53:17
- * Version: 1.0.406
+ * Last Updated: 14 декабря 2026 06:53:13
+ * Version: 1.0.407
  */
 
 using FileSyncSentinel.Components;
